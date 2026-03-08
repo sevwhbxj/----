@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div onclick="s()">这是一个点击事件</div>
+    <script>
+        let i=18;
+        if(i<18){
+            console.log('未成年');
+        }
+        else{
+            console.log('成年');
+        }
+
+        function s(){
+            alert('点击事件触发了');
+        }
+    </script>
+    <br><br>
+    <input type="text" onfocus="ss()" onblur="sss()">
+    <script>
+        function ss(){
+            console.log('获取焦点');
+        }
+        function sss(){
+            console.log('失去焦点')
+        }
+    </script>
+</body>
+</html>
